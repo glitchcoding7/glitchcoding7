@@ -24,6 +24,10 @@ I'm an aspiring software engineer and a Software Engineering student at Daffodil
 - SQL
 - Web development
 
+## Currently building
+
+- [SpendSense](https://github.com/glitchcoding7/SpendSense) — a small monthly spending tracker I'm building to count income, track expenses, and keep spending under control through the month.
+
 ## Projects I'm learning from
 
 - [PAYMAX – Secure Digital Banking and Financial Management System](https://github.com/glitchcoding7/PAYMAX-Secure-Digital-Banking-and-Financial-Management-System) — a university project I worked on with C++ while learning programming concepts.
