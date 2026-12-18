@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Khalid Bin Owalid
 
-<!--
-**glitchcoding7/glitchcoding7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring software engineer and a Software Engineering student at Daffodil International University in Dhaka, Bangladesh. I enjoy learning how software is built and turning what I learn into small, practical projects.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying Software Engineering at Daffodil International University
+- Interested in building useful projects and improving my problem-solving skills
+- Learning step by step, one project at a time
+
+## Skills
+
+- C
+- C++
+- SQL
+- Python (basics)
+- HTML & CSS (learning)
+- Git & GitHub
+
+## Currently learning
+
+- HTML and CSS
+- Python
+- SQL
+- Web development
+
+## Projects I'm learning from
+
+- [PAYMAX – Secure Digital Banking and Financial Management System](https://github.com/glitchcoding7/PAYMAX-Secure-Digital-Banking-and-Financial-Management-System) — a university project I worked on with C++ while learning programming concepts.
+- [My-first-project](https://github.com/glitchcoding7/My-first-project) — small practice work from my early steps in programming.
+
+Thanks for visiting my profile. I'm always happy to learn from other developers and keep building.
